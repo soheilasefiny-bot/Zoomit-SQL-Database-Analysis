@@ -78,7 +78,7 @@ Retrieves news articles in selected technology categories with a reading time un
 ## How to Run
 
 1. Restore or connect to a compatible SQL Server database.
-2. Open `sql/SQLQuery1.sql` in SQL Server Management Studio.
+2. Open `SQLQuery1.sql` in SQL Server Management Studio.
 3. Ensure the database name is `Zoomit.ir`, or update the USE statements accordingly.
 4. Execute the queries individually after reviewing their effects.
 
