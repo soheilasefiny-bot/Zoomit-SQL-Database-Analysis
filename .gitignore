@@ -1,0 +1,17 @@
+
+# SQL Server database backups
+*.bak
+*.trn
+
+# SQL Server database files
+*.mdf
+*.ldf
+*.ndf
+
+# Temporary files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
